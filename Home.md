@@ -6,7 +6,7 @@ O produto tem como objetivo apoiar o cadastro de usuários, autenticação, gest
 
 ## Objetivo do Projeto
 
-Criar uma API REST para demonstrar práticas de qualidade de software, testes automatizados e documentação de testes, seguindo o padrão aplicado no projeto base FielScore.
+Criar uma API REST para demonstrar práticas de qualidade de software, testes automatizados e documentação de testes.
 
 ## Escopo da V1
 
@@ -23,15 +23,12 @@ Criar uma API REST para demonstrar práticas de qualidade de software, testes au
 
 - Node.js
 - Express
-- JWT
-- bcrypt
-- Dados em memória
 - Mocha
 - SuperTest
 - Chai
 - Mochawesome
 - k6
-- Swagger
+
 - GitHub Actions
 
 ## Arquitetura Resumida
